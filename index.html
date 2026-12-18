@@ -196,7 +196,7 @@ try{store=JSON.parse(localStorage.getItem(LS)||'{}')||{};}catch(e){store={};
 store.wrong=store.wrong||{};store.star=store.star||{};store.seen=store.seen||{};store.right=store.right||{};
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));}
 catch(e){const w=$('warnBar');if(w)w.classList.add('show');}}
-const CH_NAME={13:'Ch14 成本',14:'Ch15 完全競爭',15:'Ch16 獨占',16:'Ch17 獨占性競爭',99:'原文 QuickQuiz'};
+const CH_NAME={13:'Ch14 成本（複習包 13）',14:'Ch15 完全競爭（複習包 14）',15:'Ch16 獨占（複習包 15）',16:'Ch17 獨占性競爭（複習包 16）',99:'原文 QuickQuiz'};
 const MODES=[
  {k:'quick',n:'速刷掃描',d:'短時間掃過大量觀念，答對即過'},
  {k:'star',n:'精選必考',d:'即席測驗＋核心考點，可重複練'},
