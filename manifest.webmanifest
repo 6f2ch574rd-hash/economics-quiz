@@ -1,0 +1,17 @@
+{
+  "name": "經濟學期末刷題｜Ch14–Ch17",
+  "short_name": "經濟刷題",
+  "description": "Mankiw 10e Ch14–Ch17 題庫 391 題，九種練習模式，完全離線可用。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1F4E8C",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
